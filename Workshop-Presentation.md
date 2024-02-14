@@ -1,1 +1,0 @@
-[Mendix Meetup - UI Testing with Robot Framework in Mendix.pdf](https://github.com/SebastiaandenBoer/mendix-robot-framework-demo/files/14280306/Mendix.Meetup.-.UI.Testing.with.Robot.Framework.in.Mendix.pdf)
